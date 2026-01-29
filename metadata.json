@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Sonic Architect",
+  "description": "A futuristic real-time music generator that uses Gemini AI to compose complex 4-bar loops and performs them using a browser-based synthesis engine.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
